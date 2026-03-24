@@ -16,7 +16,7 @@ const bird = {
     height: 24,
     velocity: 0,
     gravity: 0.4,        // Reduced from 0.5
-    jumpPower: -11,      // Stronger jump from -10
+    jumpPower: -7,      // Stronger jump from -10
     color: '#FFD700'
 };
 
